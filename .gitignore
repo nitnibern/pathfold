@@ -1,0 +1,7 @@
+/target
+/output
+.env
+.env.*
+!.env.example
+Cargo.toml.orig
+*.crate

@@ -1,0 +1,12 @@
+[package]
+name = "pathfold"
+version = "0.1.0"
+edition = "2021"
+
+description = "A Rust library for path folding and transformation."
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+
+[dependencies]
+reqwest = { version = "0.12", features = ["blocking"] }
+repository = "https://github.com/nitnibern/pathfold.git"
